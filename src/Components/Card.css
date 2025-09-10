@@ -1,0 +1,67 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+  flex-grow: 1;
+}
+
+.card-body a {
+  margin-top: 12px;
+  margin: auto;
+  text-decoration: none;
+  background-color: #f39c12;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition:  0.3s;
+  align-self: flex-start;
+}
+
+.card-body a:hover {
+  background-color: #d35400;
+}
+/* Container for all cards */
+.newsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* responsive columns */
+  gap: 20px;              /* space between boxes */
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;         /* center the whole grid */
+  align-items: stretch;   /* makes all boxes equal height */
+}
